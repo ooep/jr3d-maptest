@@ -123,7 +123,9 @@
   "ゆふいんの森": "/models/jr-kyusyu-kiha72/consist.json",
   "あそ": "/models/jr-kyusyu-kiha185/consist.json",
   "指宿のたまて箱": "/models/jr-kyusyu-kiha47/consist.json",
-  "海幸山幸": "/models/jr-kyusyu-kiha125/consist.json"
+  "海幸山幸": "/models/jr-kyusyu-kiha125/consist.json",
+  "SLばんえつ物語": "/models/jr-east-12-slbanetsu/consist.json",
+  "アルペン特急": "/models/toyamatihou-14760-toyamamoyou/consist.json"
  },
  "lines": {
   "浅草線": "/models/toei-5500/consist.json",
@@ -656,7 +658,8 @@
   "鈴鹿線": "/models/kintetsu-2000/consist.json",
   "tkj城北線": "/models/jr-tokai-kiha11/consist.json",
   "立山線": "/models/toyamatiho-10030/consist.json",
-  "可部線": "/models/jrw227-0/consist.json"
+  "可部線": "/models/jrw227-0/consist.json",
+  "門司港レトロ観光線": "/models/oigawa-c11-190/consist.json"
  },
  "rules": [
   {
