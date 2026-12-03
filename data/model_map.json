@@ -659,7 +659,8 @@
   "tkj城北線": "/models/jr-tokai-kiha11/consist.json",
   "立山線": "/models/toyamatiho-10030/consist.json",
   "可部線": "/models/jrw227-0/consist.json",
-  "門司港レトロ観光線": "/models/oigawa-c11-190/consist.json"
+  "門司港レトロ観光線": "/models/oigawa-c11-190/consist.json",
+  "貝塚線": "/models/nisitetu-7050/consist.json"
  },
  "rules": [
   {
