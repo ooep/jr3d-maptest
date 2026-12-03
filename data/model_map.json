@@ -660,7 +660,9 @@
   "立山線": "/models/toyamatiho-10030/consist.json",
   "可部線": "/models/jrw227-0/consist.json",
   "門司港レトロ観光線": "/models/oigawa-c11-190/consist.json",
-  "貝塚線": "/models/nisitetu-7050/consist.json"
+  "貝塚線": "/models/nisitetu-7050/consist.json",
+  "大阪モノレール本線": "/models/osakamono-2000/consist.json",
+  "彩都線": "/models/osakamono-2000/consist.json"
  },
  "rules": [
   {
