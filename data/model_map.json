@@ -58,8 +58,8 @@
   "しおかぜ": "/models/jr-shikoku-8000/consist.json",
   "南風": "/models/jr-shikoku-2700/consist.json",
   "しまんと": "/models/jr-shikoku-2700/consist.json",
-  "あしずり": "/models/jr-shikoku-2700/consist.json",
-  "うずしお": "/models/jr-shikoku-2600/consist.json",
+  "あしずり": "/models/jr-shikoku-2000/consist.json",
+  "うずしお": "/models/jr-shikoku-2700/consist.json",
   "剣山": "/models/jr-shikoku-kiha185/consist.json",
   "アクセス特急": "/models/keisei-3100/consist.json",
   "宗谷": "/models/jr-hokkaido-kiha261/consist.json",
@@ -123,9 +123,21 @@
   "ゆふいんの森": "/models/jr-kyusyu-kiha72/consist.json",
   "あそ": "/models/jr-kyusyu-kiha185/consist.json",
   "指宿のたまて箱": "/models/jr-kyusyu-kiha47/consist.json",
-  "海幸山幸": "/models/jr-kyusyu-kiha125/consist.json",
+  "海幸山幸": "/models/jr-kyusyu-kiha125-umiyama/consist.json",
   "SLばんえつ物語": "/models/jr-east-12-slbanetsu/consist.json",
-  "アルペン特急": "/models/toyamatihou-14760-toyamamoyou/consist.json"
+  "アルペン特急": "/models/toyamatihou-14760-toyamamoyou/consist.json",
+  "A列車で行こう": "/models/jr-kyusyu-kiha185/consist.json",
+  "いなほ": "/models/jr-east-e653/consist.json",
+  "おおぞら": "/models/jr-hokkaido-kiha261/consist.json",
+  "かいおう": "/models/jr-kyusyu-787/consist.json",
+  "かわかぜ": "/models/oigawa-e31/consist.json",
+  "こうや": "/models/nankai-31000/consist.json",
+  "すまた": "/models/oigawa-e31/consist.json",
+  "つがる": "/models/jr-east-e751/consist.json",
+  "とかち": "/models/jr-hokkaido-kiha261/consist.json",
+  "なすの": "/models/jr-east-e2-1000/consist.json",
+  "北斗": "/models/jr-hokkaido-kiha261/consist.json",
+  "奥大井": "/models/oigawa-e31/consist.json"
  },
  "lines": {
   "浅草線": "/models/toei-5500/consist.json",
@@ -166,7 +178,7 @@
   "大井町線": "/models/tokyu9000om-blocal/consist.json",
   "小田原線": "/models/3000-10cars/consist.json",
   "多摩線": "/models/3000-10cars/consist.json",
-  "伊勢崎線": "/models/tobu-10000/consist.json",
+  "伊勢崎線": "/models/tobu-70000-series/consist.json",
   "京急本線": "/models/keikyu-n1000-al-8c/consist.json",
   "逗子線": "/models/keikyu-n1000-al-6c/consist.json",
   "京成本線": "/models/keisei3001f/consist.json",
@@ -176,7 +188,7 @@
   "千原線": "/models/keisei3005f/consist.json",
   "金町線": "/models/keisei-3200/consist.json",
   "松戸線": "/models/n800/consist.json",
-  "相鉄本線": "/models/20000series-10cars-train/consist.json",
+  "相鉄本線": "/models/sotetsu-10000/consist.json",
   "いずみ野線": "/models/20000series-10cars-train/consist.json",
   "東海道新幹線": "/models/tf2-n700s-16car/consist.json",
   "御殿場線": "/models/jr-central-313-series-1912805926-jrc-313-6-crp-39ac872d/consist.json",
@@ -201,17 +213,17 @@
   "千葉都市モノレール2号線": "/models/urban-flyer-2cars/consist.json",
   "江ノ島電鉄線": "/models/enoden-1000/consist.json",
   "阪神なんば線": "/models/hansin-1000/consist.json",
-  "北総線": "/models/hokso7503/consist.json",
+  "北総線": "/models/hokuso-7300/consist.json",
   "伊豆急行線": "/models/izukyu-8000-series-2970424931-izukyu-8000-series-crp-3cf55604/consist.json",
-  "紀勢本線": "/models/jr-tokai-kiha25/consist.json",
+  "紀勢本線": "/models/jrw227-1000-wloc-2-2cars/consist.json",
   "大洗鹿島線": "/models/krt6000-2cars/consist.json",
   "交野線": "/models/keihan-series-13000/consist.json",
   "久里浜線": "/models/keikyu-n1000-al-6c/consist.json",
   "湯の山線": "/models/kintetsu1010-3cars-l/consist.json",
-  "北大阪急行線": "/models/om31000/consist.json",
+  "北大阪急行線": "/models/kitaosaka-9000/consist.json",
   "北神線": "/models/tf2-kobe-6000-6car/consist.json",
   "名鉄空港線": "/models/meitetsu-2000/consist.json",
-  "みなとみらい21線": "/models/tokyu5050-8cars/consist.json",
+  "みなとみらい21線": "/models/minatomirai-y500/consist.json",
   "泉北線": "/models/tf2-nankai-8300-4car/consist.json",
   "箱根登山鉄道線": "/models/hakonetozan-2000/consist.json",
   "長堀鶴見緑地線": "/models/osakametro-70/consist.json",
@@ -229,7 +241,7 @@
   "千里線": "/models/hankyu1305/consist.json",
   "嵐山本線": "/models/keihuku-2001/consist.json",
   "阪神本線": "/models/hansin-1000/consist.json",
-  "名古屋本線": "/models/meitetsu-3300-series/consist.json",
+  "名古屋本線": "/models/meitetsu-3500/consist.json",
   "常滑線": "/models/meitetsu-3300-series/consist.json",
   "犬山線": "/models/meitetsu-9500-series/consist.json",
   "大阪線": "/models/tf2-kintetsu-1a-4car/consist.json",
@@ -249,10 +261,10 @@
   "福知山線": "/models/jrw207n-haloc-4-3-cars/consist.json",
   "近鉄京都線": "/models/tf2-kintetsu-8a-4car/consist.json",
   "近鉄奈良線": "/models/9820-hutu-amagasaki-6cars/consist.json",
-  "狭山線": "/models/seibu-20000/consist.json",
+  "狭山線": "/models/seibu-2000/consist.json",
   "豊島線": "/models/seibu-30000/consist.json",
   "西武秩父線": "/models/seibu-001/consist.json",
-  "西武有楽町線": "/models/tokyu5050-8cars/consist.json",
+  "西武有楽町線": "/models/seibu-6000/consist.json",
   "長野電鉄長野線": "/models/nagano-2100/consist.json",
   "ハピラインふくい線": "/models/happylinefukui-521/consist.json",
   "富山地方鉄道本線": "/models/toyamatiho-10030/consist.json",
@@ -271,7 +283,7 @@
   "舞鶴線": "/models/jr-west-113/consist.json",
   "城南線": "/models/iyotetu-2100/consist.json",
   "宇品線": "/models/hiroden-5100/consist.json",
-  "広島電鉄循環線": "/models/hiroden-3900/consist.json",
+  "広島電鉄循環線": "/models/hiroden-800/consist.json",
   "広電本線": "/models/hiroden-3900/consist.json",
   "横川線": "/models/hiroden-1000/consist.json",
   "江波線": "/models/hiroden-1000/consist.json",
@@ -321,11 +333,11 @@
   "野田線": "/models/tobu-60000/consist.json",
   "伊野線": "/models/tosaden-2000/consist.json",
   "後免線": "/models/tosaden-2000/consist.json",
-  "東田本線": "/models/toyohasi-3200/consist.json",
+  "東田本線": "/models/toyohasi-t1000/consist.json",
   "桟橋線": "/models/tosaden-2000/consist.json",
   "富山軌道線支線": "/models/toyamatihou-8000/consist.json",
   "富山軌道線本線": "/models/toyamatihou-8000/consist.json",
-  "つくばエクスプレス線": "/models/tukubaexpress-tx1000/consist.json",
+  "つくばエクスプレス線": "/models/tukubaexp-tx2000/consist.json",
   "有馬線": "/models/kobedentetu-5000/consist.json",
   "神鉄三田線": "/models/kobedentetu-5000/consist.json",
   "粟生線": "/models/kobedentetu-5000/consist.json",
@@ -359,7 +371,7 @@
   "横浜市営地下鉄4号線": "/models/green-line/consist.json",
   "千葉都市モノレール1号線": "/models/urban-flyer-2cars/consist.json",
   "東豊線": "/models/sapporosub-9000/consist.json",
-  "池袋線": "/models/seibu-20000/consist.json",
+  "池袋線": "/models/seibu-30000/consist.json",
   "三河線": "/models/meitetsu-9500-series/consist.json",
   "亀戸線": "/models/tobu-10000/consist.json",
   "東武大師線": "/models/tobu-10000/consist.json",
@@ -371,7 +383,7 @@
   "高尾線": "/models/keio-9000/consist.json",
   "宮島線": "/models/hiroden-3900/consist.json",
   "草津線": "/models/221-4/consist.json",
-  "北陸本線": "/models/jr-west-521/consist.json",
+  "北陸本線": "/models/irishikawa-ir521/consist.json",
   "大船渡線": "/models/jr-east-kiha110/consist.json",
   "jr山田線": "/models/jr-east-kiha110/consist.json",
   "北上線": "/models/jr-east-kiha100/consist.json",
@@ -430,7 +442,7 @@
   "真岡線": "/models/mooka-14/consist.json",
   "津軽鉄道線": "/models/tugaru-21/consist.json",
   "井原線": "/models/ibara-irt355/consist.json",
-  "鹿児島本線": "/models/jr-kyusyu-811/consist.json",
+  "鹿児島本線": "/models/jr-kyusyu-787/consist.json",
   "伊丹線": "/models/hankyu-6000/consist.json",
   "遠州鉄道線": "/models/ensyu-2000/consist.json",
   "日田彦山線": "/models/jr-kyusyu-kiha40/consist.json",
@@ -441,7 +453,7 @@
   "伊田線": "/models/heichiku-400/consist.json",
   "糸田線": "/models/heichiku-400/consist.json",
   "田川線": "/models/heichiku-400/consist.json",
-  "上毛線": "/models/jomo-800/consist.json",
+  "上毛線": "/models/jomo-700/consist.json",
   "上信線": "/models/joshin-7000/consist.json",
   "明知線": "/models/aketi-10/consist.json",
   "秋田内陸線": "/models/akitanaikiku-an8800/consist.json",
@@ -483,7 +495,7 @@
   "箕面線": "/models/hankyu-8000/consist.json",
   "東山本線": "/models/okayamadenki-9200/consist.json",
   "清輝橋線": "/models/okayamadenki-9200/consist.json",
-  "長崎本線": "/models/jr-kyusyu-811/consist.json",
+  "長崎本線": "/models/jr-kyusyu-817/consist.json",
   "高浜線": "/models/iyotetu-610/consist.json",
   "横河原線": "/models/iyotetu-610/consist.json",
   "石山坂本線": "/models/keihan-600/consist.json",
@@ -512,7 +524,7 @@
   "石勝線": "/models/jr-hokkaido-h100/consist.json",
   "西九州線": "/models/matuura-mr600/consist.json",
   "飯坂線": "/models/fukushimakotu-1000/consist.json",
-  "日豊本線": "/models/jr-kyusyu-811/consist.json",
+  "日豊本線": "/models/jr-kyusyu-817/consist.json",
   "八栗ケーブル": "/models/yakuri-ko1/consist.json",
   "いわて銀河鉄道線": "/models/igriwate-7000/consist.json",
   "養老線": "/models/yoro-600/consist.json",
@@ -566,7 +578,7 @@
   "駿豆線": "/models/izuhakone-7000/consist.json",
   "小倉線": "/models/kitakyumono-1000/consist.json",
   "郡中線": "/models/iyotetu-3000/consist.json",
-  "鳥羽線": "/models/kintetsu-9000/consist.json",
+  "鳥羽線": "/models/kintetsu-1230/consist.json",
   "志摩線": "/models/kintetsu-1230/consist.json",
   "河和線": "/models/meitetsu-3500/consist.json",
   "知多新線": "/models/meitetsu-3500/consist.json",
@@ -599,7 +611,7 @@
   "山陽電鉄本線": "/models/sanyo-6000/consist.json",
   "加太線": "/models/nankai-7100/consist.json",
   "菊池線": "/models/kumamotodentetu-01/consist.json",
-  "東海道本線": "/models/jr-central-313-series-1912805926-jrc-313-6-crp-39ac872d/consist.json",
+  "東海道本線": "/models/jr-tokai-315/consist.json",
   "天理線": "/models/kintetsu-3200/consist.json",
   "名松線": "/models/jr-tokai-kiha11/consist.json",
   "宇部線": "/models/jr-west-105/consist.json",
@@ -607,7 +619,7 @@
   "太宰府線": "/models/nisitetu-6000/consist.json",
   "嵯峨野観光線": "/models/sagano-de10/consist.json",
   "高野線": "/models/nankai-8000/consist.json",
-  "1号線東山線": "/models/nagoyasub-n1000/consist.json",
+  "1号線東山線": "/models/nagoyasub-5050/consist.json",
   "2号線名城線・名港線": "/models/nagoyasub-2000/consist.json",
   "4号線名城線": "/models/nagoyasub-2000/consist.json",
   "6号線桜通線": "/models/nagoyasub-6050/consist.json",
@@ -620,19 +632,19 @@
   "桜島線": "/models/jrw323-oloc-8cars/consist.json",
   "阪急嵐山線": "/models/hankyu-8300/consist.json",
   "甲陽線": "/models/hankyu-6000/consist.json",
-  "阪急京都本線": "/models/hankyu-9300/consist.json",
+  "阪急京都本線": "/models/hankyu-8300/consist.json",
   "網干線": "/models/sanyo-3000/consist.json",
   "神戸市営地下鉄山手線": "/models/tf2-kobe-6000-6car/consist.json",
   "西神線": "/models/tf2-kobe-6000-6car/consist.json",
   "西神延伸線": "/models/tf2-kobe-6000-6car/consist.json",
   "動物園線": "/models/keio-7000/consist.json",
-  "近鉄山田線": "/models/kintetsu-5800/consist.json",
+  "近鉄山田線": "/models/kintetsu-2610/consist.json",
   "近鉄長野線": "/models/kintetsu-6400/consist.json",
   "jr山口線": "/models/jr-west-kiha40/consist.json",
-  "宇野線": "/models/jrw227-1000-uloc-2cars/consist.json",
+  "宇野線": "/models/jr-west-213/consist.json",
   "呉線": "/models/jrw227-0/consist.json",
   "佐世保線": "/models/jr-kyusyu-817/consist.json",
-  "城端線": "/models/jr-west-kiha40/consist.json",
+  "城端線": "/models/jr-west-kiha47/consist.json",
   "氷見線": "/models/jr-west-kiha40/consist.json",
   "境線": "/models/jr-west-kiha40/consist.json",
   "岩徳線": "/models/jr-west-kiha40/consist.json",
@@ -662,7 +674,18 @@
   "門司港レトロ観光線": "/models/oigawa-c11-190/consist.json",
   "貝塚線": "/models/nisitetu-7050/consist.json",
   "大阪モノレール本線": "/models/osakamono-2000/consist.json",
-  "彩都線": "/models/osakamono-2000/consist.json"
+  "彩都線": "/models/osakamono-2000/consist.json",
+  "井川線": "/models/jnr-dd20-1/consist.json",
+  "会津鬼怒川線": "/models/aidu-at700/consist.json",
+  "山陽本線": "/models/jrw227-500/consist.json",
+  "新京成線": "/models/sinkeisei-80000/consist.json",
+  "東北本線": "/models/jr-east-series-e233-3000/consist.json",
+  "比叡山鉄道線": "/models/sakamoto-cable/consist.json",
+  "筑波山鋼索鉄道線": "/models/tsukuba-cable/consist.json",
+  "箱根登山ケーブル": "/models/hakone-cable/consist.json",
+  "総武本線": "/models/jr-east-e235-1000-series/consist.json",
+  "高野山ケーブル": "/models/nankai-cable/consist.json",
+  "黒部峡谷鉄道本線": "/models/kurobe-edr/consist.json"
  },
  "rules": [
   {
@@ -673,7 +696,7 @@
    "model": "/models/tf2-e5-10car/consist.json"
   },
   {
-   "comment": "山形新幹線 つばさ(借道東北新幹線+奥羽本線,迷你断面 E3-2000)",
+   "comment": "山形新幹線 つばさ(E8系;E3系定期運用は2025-12-25終了、現全E8)",
    "exact": [
     "東北新幹線",
     "奥羽本線"
@@ -736,15 +759,53 @@
    "model": "/models/jr-east-series-e233-1000/consist.json"
   },
   {
-   "comment": "京浜東北線単独標記(根岸線規則未命中的京浜東北班次;横浜線直通排除)",
    "all": [
-    "京浜東北線"
+    "東北本線"
    ],
+   "comment": "京浜東北線(flat 无\"京浜東北線\"线名串,改判实体:含東北本線且停站全在京浜東北35站内;根岸線規則未命中的京浜東北班次;横浜線直通排除)",
+   "model": "/models/jr-east-series-e233-1000/consist.json",
    "none": [
     "横浜線",
     "根岸線"
    ],
-   "model": "/models/jr-east-series-e233-1000/consist.json"
+   "stopsIn": [
+    "大宮",
+    "さいたま新都心",
+    "与野",
+    "北浦和",
+    "浦和",
+    "南浦和",
+    "蕨",
+    "西川口",
+    "川口",
+    "赤羽",
+    "東十条",
+    "王子",
+    "上中里",
+    "田端",
+    "西日暮里",
+    "日暮里",
+    "鶯谷",
+    "上野",
+    "御徒町",
+    "秋葉原",
+    "神田",
+    "東京",
+    "有楽町",
+    "新橋",
+    "浜松町",
+    "田町",
+    "高輪ゲートウェイ",
+    "品川",
+    "大井町",
+    "大森",
+    "蒲田",
+    "川崎",
+    "鶴見",
+    "新子安",
+    "東神奈川",
+    "横浜"
+   ]
   },
   {
    "comment": "埼京線・川越線(赤羽線实体=埼京;川越線高麗川以南埼京系,八高系排除按赤羽線判)",
@@ -792,29 +853,18 @@
    "model": "/models/jr-east-series-e233-3000-15/consist.json"
   },
   {
-   "comment": "宇都宮線 小山-黒磯段普通(E131系600番台;小山-日光直通は lines 側で処理)",
+   "comment": "宇都宮線(flat 无\"宇都宮線\"线名串,改判实体:東北本線単独標記かつ上野/東京停車の東京直通列車;小山-黒磯段普通は上野/東京に停まらないため誤吸しない;日光線直通除外)",
    "exact": [
     "東北本線"
    ],
-   "stopsIn": [
-    "小山",
-    "小金井",
-    "自治医大",
-    "石橋",
-    "雀宮",
-    "宇都宮",
-    "岡本",
-    "片岡",
-    "宝積寺",
-    "氏家",
-    "蒲須坂",
-    "矢板",
-    "野崎",
-    "西那須野",
-    "那須塩原",
-    "黒磯"
+   "hasStop": [
+    "上野",
+    "東京"
    ],
-   "model": "/models/jr-e131-600-series-yamatn6/consist.json"
+   "model": "/models/jr-east-series-e233-3000-10/consist.json",
+   "none": [
+    "日光線"
+   ]
   },
   {
    "all": [
@@ -842,84 +892,12 @@
    "model": "/models/jr-east-e235-1000-series/consist.json"
   },
   {
-   "comment": "常磐線各停(千代田線直通 E233-2000;含早晚綾瀬～取手非直通各停与小田急直通)",
+   "comment": "常磐線各停(千代田線直通 E233-2000)",
    "all": [
-    "常磐線"
+    "常磐線",
+    "千代田線"
    ],
-   "model": "/models/jr-east-series-e233-2000/consist.json",
-   "stopsIn": [
-    "はるひ野",
-    "下北沢",
-    "世田谷代田",
-    "乃木坂",
-    "亀有",
-    "二重橋前",
-    "五月台",
-    "代々木上原",
-    "代々木公園",
-    "伊勢原",
-    "北千住",
-    "北小金",
-    "北松戸",
-    "北柏",
-    "北綾瀬",
-    "千歳船橋",
-    "千駄木",
-    "南柏",
-    "厚木",
-    "取手",
-    "向ヶ丘遊園",
-    "和泉多摩川",
-    "唐木田",
-    "喜多見",
-    "国会議事堂前",
-    "大手町",
-    "天王台",
-    "小田急多摩センター",
-    "小田急永山",
-    "小田急相模原",
-    "座間",
-    "愛甲石田",
-    "成城学園前",
-    "我孫子",
-    "新御茶ノ水",
-    "新松戸",
-    "新百合ヶ丘",
-    "日比谷",
-    "明治神宮前",
-    "本厚木",
-    "東北沢",
-    "松戸",
-    "柏",
-    "柿生",
-    "栗平",
-    "根津",
-    "梅ヶ丘",
-    "海老名",
-    "湯島",
-    "狛江",
-    "玉川学園前",
-    "生田",
-    "町屋",
-    "町田",
-    "登戸",
-    "百合ヶ丘",
-    "相模大野",
-    "相武台前",
-    "祖師ヶ谷大蔵",
-    "経堂",
-    "綾瀬",
-    "表参道",
-    "西日暮里",
-    "読売ランド前",
-    "豪徳寺",
-    "赤坂",
-    "金町",
-    "霞ヶ関",
-    "馬橋",
-    "鶴川",
-    "黒川"
-   ]
+   "model": "/models/jr-east-series-e233-2000/consist.json"
   },
   {
    "comment": "常磐中距離(取手以北 E531)",
@@ -927,6 +905,7 @@
     "常磐線"
    ],
    "hasStop": [
+    "取手",
     "土浦",
     "牛久",
     "荒川沖",
@@ -961,7 +940,7 @@
    "model": "/models/e231-500s-10cars/consist.json"
   },
   {
-   "comment": "総武本線东京侧(総武快速 E235-1000;千葉始発快速・成田空港/房総始発快速を含む;東西線直通は15000系へ)",
+   "comment": "総武本線东京侧(各停/総武快速 E235-1000;千葉以远 209 由下条覆盖不全则回退)",
    "all": [
     "総武本線"
    ],
@@ -988,43 +967,9 @@
     "津田沼",
     "稲毛",
     "西千葉",
-    "千葉",
-    "成田空港",
-    "上総一ノ宮",
-    "君津",
-    "佐倉",
-    "成東"
+    "千葉"
    ],
-   "model": "/models/jr-east-e235-1000-series/consist.json",
-   "none": [
-    "東京メトロ東西線"
-   ]
-  },
-  {
-   "comment": "総武本線千葉以東(209系;千葉-銚子)",
-   "exact": [
-    "総武本線"
-   ],
-   "model": "/models/209-21k/consist.json"
-  },
-  {
-   "comment": "成田線我孫子支線(E231系;我孫子-成田)",
-   "all": [
-    "成田線"
-   ],
-   "stopsIn": [
-    "我孫子",
-    "東我孫子",
-    "湖北",
-    "新木",
-    "布佐",
-    "木下",
-    "小林",
-    "安食",
-    "下総松崎",
-    "成田"
-   ],
-   "model": "/models/jr-east-e231-0-10-car/consist.json"
+   "model": "/models/jr-east-e235-1000-series/consist.json"
   },
   {
    "comment": "成田線我孫子支線/成田線(209系)",
@@ -1039,31 +984,6 @@
     "東金線"
    ],
    "model": "/models/209-21k/consist.json"
-  },
-  {
-   "comment": "八高線北段 高麗川-高崎(HB-E220系)",
-   "all": [
-    "八高線"
-   ],
-   "stopsIn": [
-    "高麗川",
-    "毛呂",
-    "越生",
-    "明覚",
-    "小川町",
-    "竹沢",
-    "折原",
-    "寄居",
-    "用土",
-    "松久",
-    "児玉",
-    "丹荘",
-    "群馬藤岡",
-    "北藤岡",
-    "倉賀野",
-    "高崎"
-   ],
-   "model": "/models/jr-east-hb-e220/consist.json"
   },
   {
    "comment": "八高線/川越線(八高系 E231-3000;埼京直通已被赤羽線规则先判)",
@@ -1168,83 +1088,109 @@
    ]
   },
   {
-   "comment": "山陽本線+赤穂線西側直通 播州赤穂-岡山/三原/新見(227系500番台 Urara)",
+   "comment": "山陽本線 米原—上郡段(225系100番台;hasStop 次要站锚点——跨段直通列车不停这些站，故不误吸跨段班次)",
    "all": [
-    "山陽本線",
-    "赤穂線"
+    "山陽本線"
+   ],
+   "hasStop": [
+    "米原",
+    "彦根",
+    "南彦根",
+    "河瀬",
+    "稲枝",
+    "能登川",
+    "安土",
+    "近江八幡",
+    "篠原",
+    "野洲",
+    "守山",
+    "栗東",
+    "草津",
+    "南草津",
+    "瀬田",
+    "石山",
+    "膳所",
+    "大津",
+    "山科",
+    "西大路",
+    "桂川",
+    "向日町",
+    "長岡京",
+    "山崎",
+    "島本",
+    "高槻",
+    "茨木",
+    "尼崎",
+    "西宮",
+    "芦屋",
+    "住吉",
+    "六甲道",
+    "元町",
+    "兵庫",
+    "須磨",
+    "垂水",
+    "舞子",
+    "明石",
+    "大久保",
+    "魚住",
+    "土山",
+    "東加古川",
+    "加古川",
+    "宝殿",
+    "曽根",
+    "ひめじ別所",
+    "御着",
+    "東姫路"
+   ],
+   "model": "/models/jrw225-100-aaloc-4cars/consist.json"
+  },
+  {
+   "comment": "山陽本線 岩国—下関(227系500番台 Kizashi)",
+   "all": [
+    "山陽本線"
    ],
    "stopsIn": [
-    "播州赤穂",
-    "天和",
-    "備前福河",
-    "寒河",
-    "日生",
-    "伊里",
-    "備前片上",
-    "西片上",
-    "伊部",
-    "香登",
-    "長船",
-    "邑久",
-    "大富",
-    "西大寺",
-    "大多羅",
-    "東岡山",
-    "高島",
-    "西川原",
-    "岡山",
-    "北長瀬",
-    "庭瀬",
-    "中庄",
-    "倉敷",
-    "西阿知",
-    "新倉敷",
-    "金光",
-    "鴨方",
-    "里庄",
-    "笠岡",
-    "大門",
-    "東福山",
-    "福山",
-    "備後赤坂",
-    "松永",
-    "東尾道",
-    "尾道",
-    "糸崎",
-    "三原",
-    "清音",
-    "総社",
-    "豪渓",
-    "日羽",
-    "美袋",
-    "備中広瀬",
-    "備中高梁",
-    "木野山",
-    "備中川面",
-    "方谷",
-    "井倉",
-    "石蟹",
-    "新見",
-    "備中神代",
-    "足立",
-    "新郷"
+    "岩国",
+    "南岩国",
+    "藤生",
+    "通津",
+    "由宇",
+    "神代",
+    "大畠",
+    "柳井港",
+    "柳井",
+    "田布施",
+    "岩田",
+    "島田",
+    "光",
+    "下松",
+    "櫛ヶ浜",
+    "徳山",
+    "新南陽",
+    "福川",
+    "戸田",
+    "富海",
+    "防府",
+    "大道",
+    "四辻",
+    "新山口",
+    "嘉川",
+    "本由良",
+    "厚東",
+    "宇部",
+    "小野田",
+    "厚狭",
+    "埴生",
+    "小月",
+    "長府",
+    "新下関",
+    "幡生",
+    "下関"
    ],
-   "model": "/models/jrw227-500/consist.json"
+   "model": "/models/jr-west-227-500-kizashi/consist.json"
   },
   {
-   "comment": "伯備線直通 岡山-新見(213系;山陰本線・赤穂線・芸備線直通は除外)",
-   "all": [
-    "伯備線"
-   ],
-   "none": [
-    "山陰本線",
-    "赤穂線",
-    "芸備線"
-   ],
-   "model": "/models/jr-west-213/consist.json"
-  },
-  {
-   "comment": "山陽本線 姫路-三原(227系500番台 Urara)",
+   "comment": "山陽本線 姫路—三原(227系500番台 Urara)",
    "all": [
     "山陽本線"
    ],
@@ -1292,68 +1238,7 @@
    "model": "/models/jrw227-500/consist.json"
   },
   {
-   "comment": "山陽本線 岩国-下関(227系500番台 Kizashi;岩国-新山口重複区間は本則優先)",
-   "all": [
-    "山陽本線"
-   ],
-   "stopsIn": [
-    "岩国",
-    "南岩国",
-    "藤生",
-    "通津",
-    "由宇",
-    "神代",
-    "大畠",
-    "柳井港",
-    "柳井",
-    "田布施",
-    "岩田",
-    "島田",
-    "光",
-    "下松",
-    "櫛ヶ浜",
-    "徳山",
-    "新南陽",
-    "福川",
-    "戸田",
-    "富海",
-    "防府",
-    "大道",
-    "四辻",
-    "新山口",
-    "嘉川",
-    "本由良",
-    "厚東",
-    "宇部",
-    "小野田",
-    "厚狭",
-    "埴生",
-    "小月",
-    "長府",
-    "新下関",
-    "幡生",
-    "下関"
-   ],
-   "model": "/models/jrw227-500/consist.json"
-  },
-  {
-   "comment": "山陽本線+可部線直通(227系0番台 Red Wing)",
-   "all": [
-    "山陽本線",
-    "可部線"
-   ],
-   "model": "/models/jrw227-0/consist.json"
-  },
-  {
-   "comment": "山陽本線+呉線直通(227系0番台 Red Wing)",
-   "all": [
-    "山陽本線",
-    "呉線"
-   ],
-   "model": "/models/jrw227-0/consist.json"
-  },
-  {
-   "comment": "山陽本線 福山-新山口(227系0番台 Red Wing)",
+   "comment": "山陽本線 福山—新山口(227系0番台 Red Wing)",
    "all": [
     "山陽本線"
    ],
@@ -1422,18 +1307,300 @@
    "model": "/models/jrw227-0/consist.json"
   },
   {
-   "comment": "山陽本線(223/225 混在,取 225-100)",
-   "all": [
-    "山陽本線"
-   ],
-   "model": "/models/jrw225-100-aaloc-4cars/consist.json"
-  },
-  {
    "comment": "関東鉄道",
    "all": [
     "常総線"
    ],
    "model": "/models/kanto-railway-dc2100-dmu/consist.json"
+  },
+  {
+   "comment": "唐津線 筑肥線電車直通(303系/305系;福岡空港直通はJR車,地下鉄車は筑前前原まで)→303",
+   "all": [
+    "唐津線"
+   ],
+   "hasStop": [
+    "筑前前原"
+   ],
+   "model": "/models/jr-kyusyu-303/consist.json"
+  },
+  {
+   "comment": "唐津線 筑肥線山本—伊万里(キハ125形単行;2020-03改正後キハ47不入)→kiha125",
+   "all": [
+    "唐津線"
+   ],
+   "hasStop": [
+    "伊万里"
+   ],
+   "model": "/models/jr-kyusyu-kiha125/consist.json"
+  },
+  {
+   "comment": "唐津線 久保田—西唐津・佐賀直通(キハ47形;筑肥電車直通は上2条先判)",
+   "all": [
+    "唐津線"
+   ],
+   "model": "/models/jr-kyusyu-kiha47/consist.json"
+  },
+  {
+   "comment": "札沼線(学園都市線)733系;731系併結運用あり・代表値733",
+   "all": [
+    "札沼線"
+   ],
+   "model": "/models/jr-hokkaido-733/consist.json"
+  },
+  {
+   "comment": "三角線普通(キハ200形;特急A列車はnames先判)",
+   "all": [
+    "三角線"
+   ],
+   "model": "/models/jr-kyusyu-kiha200/consist.json"
+  },
+  {
+   "comment": "篠栗線817系;特急かいおうはnames先判",
+   "all": [
+    "篠栗線"
+   ],
+   "model": "/models/jr-kyusyu-817/consist.json"
+  },
+  {
+   "comment": "宮崎空港線普通817系;特急3種・海幸山幸下りはnames先判",
+   "all": [
+    "宮崎空港線"
+   ],
+   "model": "/models/jr-kyusyu-817/consist.json"
+  },
+  {
+   "comment": "予土線普通列車(キハ32形;全57班普・特急なし;予讃線・中村線直通を救済)",
+   "all": [
+    "予土線"
+   ],
+   "model": "/models/jr-shikoku-kiha32/consist.json"
+  },
+  {
+   "comment": "内子線普通列車(キハ54形;特急宇和海はnames先判)",
+   "all": [
+    "内子線"
+   ],
+   "model": "/models/jr-shikoku-kiha54/consist.json"
+  },
+  {
+   "comment": "徳島線普通列車(1500形34両が多数派、1000形仅7両;特急剣山はnames先判;牟岐線直通は同型)",
+   "all": [
+    "徳島線"
+   ],
+   "model": "/models/jr-shikoku-1500/consist.json"
+  },
+  {
+   "comment": "伯備線直通 岡山-新見(213系;山陰本線・赤穂線・芸備線直通は除外)",
+   "all": [
+    "伯備線"
+   ],
+   "none": [
+    "山陰本線",
+    "赤穂線",
+    "芸備線"
+   ],
+   "model": "/models/jr-west-213/consist.json"
+  },
+  {
+   "comment": "伯備線-芸備線直通(キハ120形;芸備線全線非電化、新見-備後落合は全列車キハ120)",
+   "all": [
+    "芸備線",
+    "伯備線"
+   ],
+   "model": "/models/jr-west-kiha120/consist.json"
+  },
+  {
+   "comment": "広電 横川線(7号線 横川—広島港／8号線 横川—江波)：主力は1000形＋単行700/800形。5100形は1・2号線中心で7号線に定期運用なし、3900形は2号線・宮島線専用のため、横川線を含む全便を1000形に",
+   "all": [
+    "横川線"
+   ],
+   "model": "/models/hiroden-1000/consist.json"
+  },
+  {
+   "comment": "広電 江波線(6号線 広島—江波／8号線 横川—江波／江波—白島直通)：主力は1000形＋単行700/800形。3900形は2号線・宮島線専用のため、江波線を含む全便を1000形に",
+   "all": [
+    "江波線"
+   ],
+   "model": "/models/hiroden-1000/consist.json"
+  },
+  {
+   "comment": "広電 循環線L（#108 MC 決断：混用のため 800形を代表値に。皆実線を含むため rules[皆実線] より先に判定し 800形に）",
+   "all": [
+    "広島電鉄循環線"
+   ],
+   "model": "/models/hiroden-800/consist.json"
+  },
+  {
+   "comment": "広電 皆実線(5号線 広島—広島港 比治山下経由／皆実町六丁目始発短途／循環線L)：主力は1000形＋単行700/800形。5100形は1号線中心で5号線はラッシュ時のみ少数、3900形は2号線・宮島線専用のため、皆実線を含む全便を1000形に",
+   "all": [
+    "皆実線"
+   ],
+   "model": "/models/hiroden-1000/consist.json"
+  },
+  {
+   "comment": "北大阪急行線(9000形 POLESTAR II 自家主力;御堂筋線直通多数派会压过 lines 键，故加规则)",
+   "all": [
+    "北大阪急行線"
+   ],
+   "model": "/models/kitaosaka-9000/consist.json"
+  },
+  {
+   "all": [
+    "伯備線"
+   ],
+   "comment": "伯備線北段＋岡山-米子直通 新見-米子/出雲市(227系500番台Urara;2026-03-14起 新郷-伯耆大山・山陰本線 伯耆大山-西出雲で運用、115系G編成8編成16両を置換え;213系は新見以南のみ、キハ121/126は生山以南のみ、113/115系は退役;岡山-新見213系由R38先判、赤穂線直通由none除外)",
+   "hasStop": [
+    "新見"
+   ],
+   "model": "/models/jrw227-500/consist.json",
+   "none": [
+    "赤穂線",
+    "芸備線"
+   ]
+  },
+  {
+   "all": [
+    "伯備線"
+   ],
+   "comment": "伯備線 生山-米子(キハ121形;夕方2往復が多数派、昼間1往復はキハ126形だが同一テンプレートのため分離不可、代表値としてキハ121を取る)",
+   "model": "/models/jr-west-kiha121/consist.json",
+   "stopsIn": [
+    "生山",
+    "上菅",
+    "黒坂",
+    "根雨",
+    "武庫",
+    "江尾",
+    "伯耆溝口",
+    "岸本",
+    "伯耆大山",
+    "東山公園",
+    "米子"
+   ]
+  },
+  {
+   "comment": "宇都宮線 小山-黒磯段普通(E131系600番台;小山-日光直通は lines 側で処理)",
+   "exact": [
+    "東北本線"
+   ],
+   "stopsIn": [
+    "小山",
+    "小金井",
+    "自治医大",
+    "石橋",
+    "雀宮",
+    "宇都宮",
+    "岡本",
+    "片岡",
+    "宝積寺",
+    "氏家",
+    "蒲須坂",
+    "矢板",
+    "野崎",
+    "西那須野",
+    "那須塩原",
+    "黒磯"
+   ],
+   "model": "/models/jr-e131-600-series-yamatn6/consist.json"
+  },
+  {
+   "comment": "成田線我孫子支線(E231系;我孫子-成田)",
+   "all": [
+    "成田線"
+   ],
+   "stopsIn": [
+    "我孫子",
+    "東我孫子",
+    "湖北",
+    "新木",
+    "布佐",
+    "木下",
+    "小林",
+    "安食",
+    "下総松崎",
+    "成田"
+   ],
+   "model": "/models/jr-east-e231-0-10-car/consist.json"
+  },
+  {
+   "comment": "山陽本線+赤穂線西側直通 播州赤穂-岡山/三原/新見(227系500番台 Urara)",
+   "all": [
+    "山陽本線",
+    "赤穂線"
+   ],
+   "stopsIn": [
+    "播州赤穂",
+    "天和",
+    "備前福河",
+    "寒河",
+    "日生",
+    "伊里",
+    "備前片上",
+    "西片上",
+    "伊部",
+    "香登",
+    "長船",
+    "邑久",
+    "大富",
+    "西大寺",
+    "大多羅",
+    "東岡山",
+    "高島",
+    "西川原",
+    "岡山",
+    "北長瀬",
+    "庭瀬",
+    "中庄",
+    "倉敷",
+    "西阿知",
+    "新倉敷",
+    "金光",
+    "鴨方",
+    "里庄",
+    "笠岡",
+    "大門",
+    "東福山",
+    "福山",
+    "備後赤坂",
+    "松永",
+    "東尾道",
+    "尾道",
+    "糸崎",
+    "三原",
+    "清音",
+    "総社",
+    "豪渓",
+    "日羽",
+    "美袋",
+    "備中広瀬",
+    "備中高梁",
+    "木野山",
+    "備中川面",
+    "方谷",
+    "井倉",
+    "石蟹",
+    "新見",
+    "備中神代",
+    "足立",
+    "新郷"
+   ],
+   "model": "/models/jrw227-500/consist.json"
+  },
+  {
+   "comment": "山陽本線+可部線直通(227系0番台 Red Wing)",
+   "all": [
+    "山陽本線",
+    "可部線"
+   ],
+   "model": "/models/jrw227-0/consist.json"
+  },
+  {
+   "comment": "山陽本線+呉線直通(227系0番台 Red Wing)",
+   "all": [
+    "山陽本線",
+    "呉線"
+   ],
+   "model": "/models/jrw227-0/consist.json"
   },
   {
    "comment": "東北本線東北地区(701系;仙台・盛岡方面)",
